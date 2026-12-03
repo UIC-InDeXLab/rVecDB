@@ -5,7 +5,7 @@ Read this first. Then read `experiment-plan.md` (Status section at the top) and 
 ## What this project is
 
 Experiments for the paper *"Toward Relational-Vector Databases with Schema-Structured Embeddings"*
-(VLDB 2027 vision paper, UIC InDeXLab).
+(Under review at VLDB 2027, UIC InDeXLab).
 
 **Idea in one line:** one embedding vector, split into fixed **blocks** (taxonomy | habitat | diet | rest),
 so a database can run filters, rankings, bands and GROUP BY on facets of *unlabeled* data.
